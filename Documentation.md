@@ -15,4 +15,4 @@ upper_count : 2 <br/>
 }
 ## Use cases:
 This API might be helpful for password validation when we require password containing capital letter and special character for example.<br/>
-I also will be usefull when we have to make sure that user login does not contain special character.
+It also will be usefull when we have to make sure that user login does not contain special character.
