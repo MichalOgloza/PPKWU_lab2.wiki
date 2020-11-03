@@ -10,8 +10,8 @@ Typing "/count/H3ll0W0rld!" will return following result: <br/>
 { <br/>
 digit_count : 3 <br/>
 lower_count : 5 <br/>
-upper_count : 2 <br/>
 special_count : 1 <br/>
+upper_count : 2 <br/>
 }
 ## Use cases:
 This API might be helpful for password validation when we require password containing capital letter and special character for example.<br/>
